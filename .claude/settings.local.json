@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\moimo\\\\Desktop\\\\Ragent\\\\cnss_analyzer\"; $env:PYTHONIOENCODING=\"utf-8\"; .\\\\.venv\\\\Scripts\\\\python.exe main.py --demo 2>&1)",
+      "PowerShell(cd \"c:\\\\Users\\\\moimo\\\\Desktop\\\\Ragent\\\\cnss_analyzer\"; $env:PYTHONIOENCODING=\"utf-8\"; .\\\\.venv\\\\Scripts\\\\python.exe main.py --demo --json-only 2>$null | Select-Object -First 10)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
